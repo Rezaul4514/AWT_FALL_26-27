@@ -1,5 +1,4 @@
 "use client";
-
 import { useState } from "react";
 import { initialCourses, student, MAX_CREDITS, MAX_SEATS, type Course } from "../data";
 import CourseRow from "../components/CourseRow";
@@ -9,7 +8,7 @@ type Message = { text: string; ok: boolean };
 
 export default function RegisterPage() {
   const [courses, setCourses] = useState<Course[]>(initialCourses);
-  const [registered, setRegistered] = useState<Course[]>([]);
+  const [registered, setRegistered] = useState<Course[]>([]);=
   const [message, setMessage] = useState<Message | null>(null);
 
   const totalCredits = registered.reduce((sum, c) => sum + c.credits, 0);
