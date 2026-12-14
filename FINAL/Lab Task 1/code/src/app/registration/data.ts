@@ -13,8 +13,8 @@ export type Student = {
 };
 
 export const student: Student = {
-  id: "23-50001-1",
-  name: "Rahim Ahmed",
+  id: "22-48040-2",
+  name: "Rezaul Islam",
   completed: ["CSC 1102", "CSC 1203", "MAT 1102"],
 };
 

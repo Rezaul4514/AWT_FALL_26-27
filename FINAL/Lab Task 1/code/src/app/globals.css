@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -5,14 +6,14 @@
 }
 
 body {
-  background: #f3f4f6;
-  color: #1f2937;
+  background: #f0f9ff;
+  color: #0f172a;
   font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.5;
 }
 
 a {
-  color: #4f46e5;
+  color: #0284c7;
   text-decoration: none;
 }
 
@@ -22,8 +23,9 @@ a {
   padding: 24px 20px 60px;
 }
 
+/* Navigation */
 .nav {
-  background: #1f2937;
+  background: #0f172a;
   color: #fff;
 }
 
@@ -42,35 +44,41 @@ a {
 }
 
 .nav a {
-  color: #d1d5db;
+  color: #cbd5e1;
 }
 
 .nav a:hover {
-  color: #fff;
+  color: #38bdf8;
 }
 
+/* Headings */
 h1 {
   font-size: 26px;
   margin-bottom: 6px;
+  color: #0f172a;
 }
 
 h2 {
   font-size: 20px;
   margin: 24px 0 10px;
+  color: #1e293b;
 }
 
 .muted {
-  color: #6b7280;
+  color: #64748b;
 }
 
+/* Cards */
 .card {
-  background: #fff;
-  border: 1px solid #e5e7eb;
-  border-radius: 12px;
-  padding: 18px 20px;
+  background: #ffffff;
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+  padding: 22px 24px;
   margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
 }
 
+/* Rules */
 .rules {
   margin: 8px 0 0 18px;
 }
@@ -79,11 +87,12 @@ h2 {
   margin: 4px 0;
 }
 
+/* Tables */
 table {
   width: 100%;
   border-collapse: collapse;
   background: #fff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #dbeafe;
   border-radius: 12px;
   overflow: hidden;
 }
@@ -92,12 +101,13 @@ th,
 td {
   text-align: left;
   padding: 10px 12px;
-  border-bottom: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e2e8f0;
   font-size: 15px;
 }
 
 th {
-  background: #f9fafb;
+  background: #e0f2fe;
+  color: #0c4a6e;
   font-weight: 600;
 }
 
@@ -105,15 +115,17 @@ tr:last-child td {
   border-bottom: none;
 }
 
+/* Course status */
 .full {
-  color: #b91c1c;
+  color: #dc2626;
   font-weight: 600;
 }
 
 .left {
-  color: #047857;
+  color: #059669;
 }
 
+/* Buttons */
 .btn {
   padding: 8px 14px;
   font-size: 15px;
@@ -121,20 +133,21 @@ tr:last-child td {
   border: none;
   border-radius: 8px;
   cursor: pointer;
+  transition: background 0.2s ease;
 }
 
 .btn-take {
-  background: #4f46e5;
+  background: #0284c7;
   color: #fff;
 }
 
 .btn-take:hover {
-  background: #4338ca;
+  background: #0369a1;
 }
 
 .btn-drop {
   background: #fff;
-  color: #b91c1c;
+  color: #dc2626;
   border: 1px solid #fca5a5;
 }
 
@@ -142,12 +155,18 @@ tr:last-child td {
   display: inline-block;
   margin-top: 14px;
   padding: 10px 18px;
-  background: #4f46e5;
+  background: #0284c7;
   color: #fff;
   border-radius: 8px;
   font-weight: 600;
+  transition: background 0.2s ease;
 }
 
+.btn-start:hover {
+  background: #0369a1;
+}
+
+/* Messages */
 .message {
   padding: 12px 16px;
   border-radius: 10px;
@@ -167,27 +186,30 @@ tr:last-child td {
   border: 1px solid #fecaca;
 }
 
+/* Course badges */
 .badge {
   display: inline-block;
-  background: #eef2ff;
-  color: #4338ca;
+  background: #e0f2fe;
+  color: #0369a1;
   border-radius: 999px;
-  padding: 2px 10px;
+  padding: 4px 12px;
   font-size: 13px;
   margin: 2px 4px 2px 0;
 }
 
+/* Credit information */
 .total {
   font-weight: 700;
   margin-top: 10px;
+  color: #0f172a;
 }
 
 .eligible {
-  color: #047857;
+  color: #059669;
   font-weight: 600;
 }
 
 .not-eligible {
-  color: #b91c1c;
+  color: #dc2626;
   font-weight: 600;
 }
